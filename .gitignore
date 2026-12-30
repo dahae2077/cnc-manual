@@ -1,0 +1,6 @@
+# 임시/OS 파일
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.log
